@@ -1,0 +1,4 @@
+flask
+spacy
+gunicorn
+# install a spaCy model, e.g. en_core_web_sm
